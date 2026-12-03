@@ -1,4 +1,4 @@
-% ch2_sol_4e.m. Parametric curve.
+% Ch2_sol_4e.m. Parametric curve.
 t=linspace(-4,4,1000);
 x=t.^2-3*t;
 y=t.^3-9*t;

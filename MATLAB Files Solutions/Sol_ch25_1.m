@@ -1,5 +1,6 @@
-% Ch25_sol1
-% Input matrix. Sorry, there is a misprint in the book.
+% Ch25_sol1.
+% Input matrix. Sorry, there are misprints in the book.
+% See column 8 in M.
 M = [ ...
     0   0   0   0   0   0   0   0   0;
     0   0   0.9 0.8 0.8 0.9 0.3 0.1 0;

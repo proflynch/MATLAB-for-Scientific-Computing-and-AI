@@ -1,4 +1,4 @@
-% ch7_sol_1.m. Compare Quick Sort and MATLAB Sort.
+% Ch7_sol_1.m. Compare Quick Sort and MATLAB Sort.
 n=10000;
 A=rand(1,n);
 % MATLAB sort.

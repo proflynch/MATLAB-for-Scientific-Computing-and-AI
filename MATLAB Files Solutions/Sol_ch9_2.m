@@ -1,4 +1,4 @@
-% ch9_sol_2.m. Elliptic Curve Diffie-Helman Key Exchange.
+% Ch9_sol_2.m. Elliptic Curve Diffie-Helman Key Exchange.
 clear;clc;
 % Curve parameters: y^2 = x^3 + ax + b (mod p).
 p=17;a=2;b=2;

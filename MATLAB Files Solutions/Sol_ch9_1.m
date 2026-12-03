@@ -1,4 +1,4 @@
-% ch9_sol_1.m. XOR Cipher.
+% Ch9_sol_1.m. XOR Cipher.
 plaintext='XOR Cryptography';
 key='MATLAB';
 plainASCII=uint8(plaintext);

@@ -1,4 +1,4 @@
-% ch2_sol_5c.m. Logistic map: mu = 4.
+% Ch2_sol_5c.m. Logistic map: mu = 4.
 mu=4;N=100;
 x=zeros(1,N+1);
 % Initial condition.

@@ -1,4 +1,4 @@
-% ch2_sol_4d.m.
+% Ch2_sol_4d.m.
 % Define x and y ranges.
 [x,y]=meshgrid(linspace(-3,3,200),linspace(-1,1,200));
 % Define z.

@@ -1,4 +1,4 @@
-% ch5_sol_1.m. Lotka-Volterra Model.
+% Ch5_sol_1.m. Lotka-Volterra Model.
 % Parameters.
 alpha=0.6;c=1.3;gamma=1;delta=3;
 tspan=linspace(0,50,5000);

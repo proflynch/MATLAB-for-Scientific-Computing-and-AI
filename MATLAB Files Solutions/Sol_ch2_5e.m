@@ -1,4 +1,4 @@
-% ch2_sol_5e.m.
+% Ch2_sol_5e.m.
 n=1;      % Also for n=3.
 m=100;    % Also for m=200.
 fprintf(' a    b    c\n');

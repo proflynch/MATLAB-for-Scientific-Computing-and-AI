@@ -1,4 +1,4 @@
-% ch7_sol_4.m.
+% Ch7_sol_4.m.
 % Conway's Game of Life with Pattern Detection.
 N=100;
 grid=rand(N)>0.9;

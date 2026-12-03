@@ -1,4 +1,4 @@
-% ch5_sol4.m.
+% Ch5_sol4.m.
 % Parameters.
 alpha=0.15;mu=6;tau=2.5;
 % Equilibrium values.
